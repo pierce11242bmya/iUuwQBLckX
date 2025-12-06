@@ -1,0 +1,9 @@
+from random import randint
+
+def generate_random_numbers(n):
+    random_numbers = [randint(1, 100) for _ in range(n)]
+    return random_numbers
+
+n = randint(10, 20)
+random_list = generate_random_numbers(n)
+print(random_list)
